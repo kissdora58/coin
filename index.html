@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <title>Flip the coin | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        color:#ECEDF0;
+        font-family:'Kanit',sans-serif;
+        font-weight:600px;
+        background-color: #404A65;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+      #flex{
+        display:flex;
+        flex-direction:column;
+        align-items: center;
+      }
+      h1{
+        font-size:64px;
+        text-shadow: 2px 2px 0px #35383f;
+        -webkit-text-stroke-width: 5px;
+        -webkit-text-stroke-color: #35383f;
+      }
+      p{
+        font-size:24px;
+      }
+      button{
+        font-size:20px;
+        font-weight:bold;
+        color:white;
+        background:#1F6FB0;
+        padding:10px 30px;
+        border-radius:10px;
+        border:none;
+        box-shadow: 0px 4px 0px 0px #23649b;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <main id="flex">
+      <h1>Flip the coin</h1>
+      <p>Press the coin or the button to flip the coin</p>
+      <img src="resources/heads.svg" alt="coin">
+      <img src="resources/shadow.svg" alt="shadow">
+      <p>Heads</p>
+      <button>RANDOM</button>
+    </main>
+
+    <div class="author-info">
+      Coded by <a href="#">Your Name Here</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+  </body>
+</html>
